@@ -97,6 +97,8 @@ You may need to restart your terminal after installation for the changes to take
 
 > After installation run `tpy version` to verify that the installation was successful.
 
+The Linux release binary is built on Ubuntu 22.04 to avoid requiring the newer GLIBC version used by the latest Ubuntu runner.
+
 ### Windows
 
 1. Download the `tpy.exe` binary from the [latest release](https://github.com/cophilot/templify/releases/latest)
@@ -283,10 +285,9 @@ tpy load https://github.com/cophilot/templify-vault/tree/main/React-ts
 
 ## [Release Notes](https://github.com/cophilot/templify/blob/master/CHANGELOG.md)
 
-### [v2.1.0](https://github.com/cophilot/templify/milestone/4)
+### [v2.1.1](https://github.com/cophilot/templify/milestone/7) (2026-12-03)
 
-- Added execution of command after the generation of a template [#2](https://github.com/cophilot/templify/issues/2)
-- Bug fix when loading remote templates [#37](https://github.com/cophilot/templify/issues/37)
+- Installing requires GLIBC_2.39. Fix built to older ubuntu version [#40](https://github.com/cophilot/templify/issues/40))
 
 ---
 

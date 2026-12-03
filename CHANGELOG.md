@@ -2,6 +2,12 @@
 
 ---
 
+## [v2.1.1](https://github.com/cophilot/templify/milestone/7) (2026-12-03)
+
+- Installing requires GLIBC_2.39. Fix built to older ubuntu version [#40](https://github.com/cophilot/templify/issues/40)
+
+---
+
 ## [v2.1.0](https://github.com/cophilot/templify/milestone/4) (2026-03-28)
 
 - Added execution of command after the generation of a template [#2](https://github.com/cophilot/templify/issues/2)
